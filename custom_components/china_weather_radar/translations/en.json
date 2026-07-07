@@ -1,0 +1,45 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "China Weather Radar",
+        "description": "Set the China Weather radar product page URL.",
+        "data": {
+          "name": "Name",
+          "url": "Radar URL"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Failed to connect to the radar page.",
+      "invalid_url": "Enter a valid HTTP or HTTPS URL.",
+      "no_radar_image": "No radar PNG image was found on this page."
+    },
+    "abort": {
+      "already_configured": "This radar URL is already configured."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "China Weather Radar options",
+        "data": {
+          "url": "Radar URL",
+          "scan_interval_minutes": "Update interval in minutes"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Failed to connect to the radar page.",
+      "invalid_url": "Enter a valid HTTP or HTTPS URL.",
+      "no_radar_image": "No radar PNG image was found on this page."
+    }
+  },
+  "entity": {
+    "camera": {
+      "radar": {
+        "name": "Radar"
+      }
+    }
+  }
+}

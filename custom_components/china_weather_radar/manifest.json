@@ -1,0 +1,9 @@
+{
+  "domain": "china_weather_radar",
+  "name": "China Weather Radar",
+  "codeowners": [],
+  "config_flow": true,
+  "documentation": "https://github.com/custom-components/china_weather_radar",
+  "iot_class": "cloud_polling",
+  "version": "0.1.0"
+}

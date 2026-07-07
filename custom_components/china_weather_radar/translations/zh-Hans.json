@@ -1,0 +1,45 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "中国天气雷达",
+        "description": "设置中国天气网雷达产品页面 URL。",
+        "data": {
+          "name": "名称",
+          "url": "雷达 URL"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "无法连接到雷达页面。",
+      "invalid_url": "请输入有效的 HTTP 或 HTTPS URL。",
+      "no_radar_image": "这个页面里没有找到雷达 PNG 图片。"
+    },
+    "abort": {
+      "already_configured": "这个雷达 URL 已经配置过。"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "中国天气雷达选项",
+        "data": {
+          "url": "雷达 URL",
+          "scan_interval_minutes": "更新间隔（分钟）"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "无法连接到雷达页面。",
+      "invalid_url": "请输入有效的 HTTP 或 HTTPS URL。",
+      "no_radar_image": "这个页面里没有找到雷达 PNG 图片。"
+    }
+  },
+  "entity": {
+    "camera": {
+      "radar": {
+        "name": "雷达"
+      }
+    }
+  }
+}
